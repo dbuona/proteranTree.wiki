@@ -19,6 +19,7 @@ is there correlation with height?
 is there a phylogenetic signal?
 Other traits?
 2a) More complete phylogenetic assessment of better resolved clade
+2b) If strong correlations exist, try and identify the base state for the transition eg does wind pollination beget proteranthy or visa versa. 
 
 3) Flo_buds:
 How fixed is proteranthy? To what degree are cue sensitivities coordinated within a species?
